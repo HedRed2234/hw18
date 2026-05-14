@@ -6,7 +6,7 @@ $("section").remove();
 
 $("#magicDiv").addClass("addClass").text("Lumos Maxima");
 
-$("#rectangleBtn").click(function(){
+$("#rectangleBtn").on("click", function(){
   $(".box").stop(true);
   $(".box")
     .animate({
@@ -23,7 +23,7 @@ $("#rectangleBtn").click(function(){
     }, 1000);
 });
 
-$("#triangleBtn").click(function(){
+$("#triangleBtn").on( "click", function(){
   $(".box").stop(true);
   $(".box")
     .animate({
@@ -41,7 +41,7 @@ $("#triangleBtn").click(function(){
 });
 
 let isBig = false;
-$("#scaleBtn").click(function(){
+$("#scaleBtn").on("click", function(){
     $(".box").stop(true);
     if(!isBig){
       $(".box").animate({
@@ -64,7 +64,7 @@ $("#scaleBtn").click(function(){
 
 
 let expanded = false;
-$("#scaleBtn").click(function () {
+$("#scaleBtn").on("click", function () {
   if (!expanded) {
     $(".box").animate({
       width: "400px",
